@@ -51,8 +51,8 @@ public class ForwardKinematics {
 		}  
 		
 		//Paso recursivo
-		for (Node n : node.getChildren()) {  //no sé si está bien recorrido
-			n.addChild(node); 
+		for (Node nd : node.getChildren()) {  //no sé si está bien recorrido
+			nd.addChild(node); 
 			computePositions(link, x, y,accumulatedAngle + link.getAngle()); 
 			
 		} 
